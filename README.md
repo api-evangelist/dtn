@@ -82,7 +82,6 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Archive API](https://apis.io/apis/dtn/dtn-archive-api/) — The Archive API from DTN — 2 operation(s) for archive.
 - [DTN Atmospheric Soundings API](https://apis.io/apis/dtn/dtn-atmospheric-soundings-api/) — Atmospheric Soundings
 - [DTN Auth API](https://apis.io/apis/dtn/dtn-auth-api/) — The Auth API from DTN — 1 operation(s) for auth.
-- [DTN Catalog API](https://apis.io/apis/dtn/dtn-catalog-api/) — Returns layers and layer groups.
 - [DTN Codes API](https://apis.io/apis/dtn/dtn-codes-api/) — The Codes API from DTN — 3 operation(s) for codes.
 - [DTN Convective SIGMET API](https://apis.io/apis/dtn/dtn-convective-sigmet-api/) — On demand Convective SIGMETs via API
 - [DTN Coverage Daily API](https://apis.io/apis/dtn/dtn-coverage-daily-api/) — The Coverage Daily API from DTN — 1 operation(s) for coverage daily.
@@ -91,7 +90,6 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Directions API](https://apis.io/apis/dtn/dtn-directions-api/) — Cacheable route geometry endpoints (Mapbox Directions API)
 - [DTN API](https://apis.io/apis/dtn/dtn-dtn-api/) — The DTN API from DTN — 3 operation(s) for dtn.
 - [DTN Tropical Cyclone API](https://apis.io/apis/dtn/dtn-dtn-tropical-cyclone-api-api/) — The DTN Tropical Cyclone API API from DTN — 1 operation(s) for dtn tropical cyclone api.
-- [DTN Endpoints API](https://apis.io/apis/dtn/dtn-endpoints-api/) — The the Agency Bulletin API (ABA) is designed around two major endpoints, each offering unique functionalities tailored to your diverse weather bulletin…
 - [DTN Event Geojson API](https://apis.io/apis/dtn/dtn-event-geojson-api/) — The Event Geojson API from DTN — 1 operation(s) for event geojson.
 - [DTN Event Predictions API](https://apis.io/apis/dtn/dtn-event-predictions-api/) — The Event Predictions API from DTN — 1 operation(s) for event predictions.
 - [DTN Excessive Rainfall Outlook API](https://apis.io/apis/dtn/dtn-excessive-rainfall-outlook-api/) — Excessive Rainfall Outlook
@@ -99,14 +97,11 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Geocoder API](https://apis.io/apis/dtn/dtn-geocoder-api/) — Returns location information or geographic coordinates from a geocoding service. Supports forward and reverse geocoding.
 - [DTN Geographic Areas API](https://apis.io/apis/dtn/dtn-geographic-areas-api/) — The Geographic Areas API from DTN — 2 operation(s) for geographic areas.
 - [DTN Get Eei Forecast API](https://apis.io/apis/dtn/dtn-get-eei-forecast-api/) — The Get Eei Forecast API from DTN — 2 operation(s) for get eei forecast.
-- [DTN Health API](https://apis.io/apis/dtn/dtn-health-api/) — Utility endpoints used by K8s
-- [DTN Health Check API](https://apis.io/apis/dtn/dtn-health-check-api/) — The Health Check API from DTN — 1 operation(s) for health check.
 - [DTN History API](https://apis.io/apis/dtn/dtn-history-api/) — The History API from DTN — 4 operation(s) for history.
 - [DTN Hiwc API](https://apis.io/apis/dtn/dtn-hiwc-api/) — On demand Hiwc via API
 - [DTN Hourly Predictions API](https://apis.io/apis/dtn/dtn-hourly-predictions-api/) — The Hourly Predictions API from DTN — 1 operation(s) for hourly predictions.
 - [DTN Icing API](https://apis.io/apis/dtn/dtn-icing-api/) — On demand Icing via API
 - [DTN Image API](https://apis.io/apis/dtn/dtn-image-api/) — Allows generation of custom tailored map images
-- [DTN Information API](https://apis.io/apis/dtn/dtn-information-api/) — The Information API from DTN — 5 operation(s) for information.
 - [DTN Jet Stream Axis API](https://apis.io/apis/dtn/dtn-jetstreamaxis-api/) — On demand JetStreamAxis via API
 - [DTN Land Crop API](https://apis.io/apis/dtn/dtn-land-crop-api/) — The Land Crop API from DTN — 1 operation(s) for land crop.
 - [DTN Land Details API](https://apis.io/apis/dtn/dtn-land-details-api/) — The Land Details API from DTN — 5 operation(s) for land details.
@@ -124,11 +119,9 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Observations API](https://apis.io/apis/dtn/dtn-observations-api/) — Historical weather observation data
 - [DTN Option Series API](https://apis.io/apis/dtn/dtn-option-series-api/) — The Option Series API from DTN — 1 operation(s) for option series.
 - [DTN Order API](https://apis.io/apis/dtn/dtn-order-api/) — The Order API from DTN — 1 operation(s) for order.
-- [DTN Orders API](https://apis.io/apis/dtn/dtn-orders-api/) — The Orders API from DTN — 3 operation(s) for orders.
 - [DTN Outlooks API](https://apis.io/apis/dtn/dtn-outlooks-api/) — Convective and Fire Outlooks
 - [DTN Ozone API](https://apis.io/apis/dtn/dtn-ozone-api/) — On demand Ozone via API
 - [DTN PADD Daily API](https://apis.io/apis/dtn/dtn-padd-daily-api/) — The PADD Daily API from DTN — 1 operation(s) for padd daily.
-- [DTN Parameters API](https://apis.io/apis/dtn/dtn-parameters-api/) — This API offers climatological data for any numerical month and day, including leap day (February 29). It’s possible to aggregate certain parameters over…
 - [DTN Pavement Conditions API](https://apis.io/apis/dtn/dtn-pavement-conditions-api/) — Pavement condition data endpoints
 - [DTN PIREP API](https://apis.io/apis/dtn/dtn-pirep-api/) — On demand PIREPS via API
 - [DTN Portfolios API](https://apis.io/apis/dtn/dtn-portfolios-api/) — The Portfolios API from DTN — 2 operation(s) for portfolios.
@@ -173,6 +166,13 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Winds Aloft API](https://apis.io/apis/dtn/dtn-winds-aloft-api/) — On demand Winds Aloft data via API
 - [DTN Zulu (Icing) AIRMET API](https://apis.io/apis/dtn/dtn-zulu-icing-airmet-api/) — On demand Zulu (Icing) AIRMETs via API
 - [DTN APIs API](https://apis.io/apis/dtn/dtn-apis-api/) — Endpoints for the api/catalog resources
+- [DTN Catalog API](https://apis.io/apis/dtn/dtn-catalog-api/) — Returns layers and layer groups.
+- [DTN Endpoints API](https://apis.io/apis/dtn/dtn-endpoints-api/) — The the Agency Bulletin API (ABA) is designed around two major endpoints, each offering unique functionalities tailored to your diverse weather bulletin…
+- [DTN Health API](https://apis.io/apis/dtn/dtn-health-api/) — Utility endpoints used by K8s
+- [DTN Health Check API](https://apis.io/apis/dtn/dtn-health-check-api/) — The Health Check API from DTN, for health check.
+- [DTN Information API](https://apis.io/apis/dtn/dtn-information-api/) — The Information API from DTN, for information.
+- [DTN Orders API](https://apis.io/apis/dtn/dtn-orders-api/) — The Orders API from DTN, for orders.
+- [DTN Parameters API](https://apis.io/apis/dtn/dtn-parameters-api/) — This API offers climatological data for any numerical month and day, including leap day (February 29). It’s possible to aggregate certain parameters over…
 
 ### Published properties
 
@@ -202,13 +202,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Dtn Agentic Access](https://apis.io/agentic-access/dtn/dtn-agentic-access/)
+- [DTN Agentic Access](https://apis.io/agentic-access/dtn/dtn-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (70)
 
 The data models the API reads and writes.
 
-- [DTN Weather Observation](https://apis.io/schemas/dtn/dtn-weather-observation/)
+- [Schema for an API](https://apis.io/schemas/dtn/dtn-api/)
+- [APIs](https://apis.io/schemas/dtn/dtn-api-list/)
+- [APIs grouped by category](https://apis.io/schemas/dtn/dtn-api-list-grouped-by-cat/)
+- [Schema for an API specs version](https://apis.io/schemas/dtn/dtn-api-version/)
+- [Catalog](https://apis.io/schemas/dtn/dtn-catalog/)
+- [County](https://apis.io/schemas/dtn/dtn-county/)
+- [Crop](https://apis.io/schemas/dtn/dtn-crop/)
+- [CurrentConditionsResponse](https://apis.io/schemas/dtn/dtn-current-conditions-response/)
+- [DailyCoverages](https://apis.io/schemas/dtn/dtn-daily-coverages/)
+- [DailyForecastResponse](https://apis.io/schemas/dtn/dtn-daily-forecast-response/)
+- [DailyHistory](https://apis.io/schemas/dtn/dtn-daily-history/)
+- [DailyPADDs](https://apis.io/schemas/dtn/dtn-daily-padds/)
+- [DailyRacks](https://apis.io/schemas/dtn/dtn-daily-racks/)
+- [DirectionsResponse](https://apis.io/schemas/dtn/dtn-directions-response/)
+- [eventFeatureCollection](https://apis.io/schemas/dtn/dtn-event-feature-collection/)
+- [featureCollection](https://apis.io/schemas/dtn/dtn-feature-collection/)
+- [FeatureCollectionRoute](https://apis.io/schemas/dtn/dtn-feature-collection-route/)
+- [fips](https://apis.io/schemas/dtn/dtn-fips/)
+- [ForwardCurve](https://apis.io/schemas/dtn/dtn-forward-curve/)
+- [GeoJsonAlertResponse](https://apis.io/schemas/dtn/dtn-geo-json-alert-response/)
+- [HourlyForecastResponse](https://apis.io/schemas/dtn/dtn-hourly-forecast-response/)
+- [hourlyPrediction](https://apis.io/schemas/dtn/dtn-hourly-prediction/)
+- [HoursSymbol](https://apis.io/schemas/dtn/dtn-hours-symbol/)
+- [LandCrop](https://apis.io/schemas/dtn/dtn-land-crop/)
+- [LandSearchResult](https://apis.io/schemas/dtn/dtn-land-search-result/)
+- …and 45 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -247,48 +272,50 @@ Postman and Open Collection request collections.
 - [Refined Fuels USMD API](https://apis.io/collections/dtn/open-dtn-refined-fuels-demand/)
 - …and 12 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Dtn Weather Conditions Api Overlay](https://apis.io/overlays/dtn/dtn-weather-conditions-api-overlay/)
+- [DTN Coverage Daily Api Certification Overlay](https://apis.io/overlays/dtn/dtn-coverage-daily-api-certification-overlay/)
+- [DTN Weather Conditions Api Overlay](https://apis.io/overlays/dtn/dtn-weather-conditions-api-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [DTN — jsonschema rules](https://apis.io/rules/dtn/dtn-jsonschema-spectral-rules/)
+- [DTN API Rules](https://apis.io/rules/dtn/dtn-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dtn Authentication](https://apis.io/security/dtn/dtn-authentication/)
-- [Dtn Domain Security](https://apis.io/security/dtn/dtn-domain-security/)
+- [DTN Authentication](https://apis.io/security/dtn/dtn-authentication/)
+- [DTN Domain Security](https://apis.io/security/dtn/dtn-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Dtn Scopes](https://apis.io/scopes/dtn/dtn-scopes/)
+- [DTN Scopes](https://apis.io/scopes/dtn/dtn-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dtn Plans Pricing](https://apis.io/plans/dtn/dtn-plans-pricing/)
+- [DTN Plans Pricing](https://apis.io/plans/dtn/dtn-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dtn Rate Limits](https://apis.io/rate-limits/dtn/dtn-rate-limits/)
+- [DTN Rate Limits](https://apis.io/rate-limits/dtn/dtn-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dtn Finops](https://apis.io/finops/dtn/dtn-finops/)
+- [DTN Finops](https://apis.io/finops/dtn/dtn-finops/)
 
 ## Where to find this API
 
@@ -300,24 +327,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://devportal.dtn.com/catalog)
 - [Support](https://www.dtn.com/contact-us/)
 - [Blog](https://www.dtn.com/feed/)
+- [Security](https://tims.dtn.com/Security/Accounts/Login)
 - [Terms of service](https://www.dtn.com/subscription-agreement-standard-terms-conditions/)
 - [Privacy policy](https://www.dtn.com/wp-content/uploads/2020/04/DTN-External-Privacy-Statement.pdf)
 - [Status](https://status.dtn.com/)
 
 ## API Evangelist rating
 
-**Kin Score 50.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 60.5 |
+| Contract quality | 61.7 |
 | Contract governance | 14.4 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 68.5 |
-| Access clarity | 26.3 |
+| Access clarity | 34.0 |
 
-**Agent readiness 32.0** — agent-ready
+**Agent readiness 33.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -328,9 +356,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -342,8 +370,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.4** — Energy & Utilities
+**Regulatory alignment 29.5** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dtn/](https://apis.io/providers/dtn/).
 
