@@ -169,9 +169,9 @@ Everything profiled for DTN is published on APIs.io rather than in this reposito
 - [DTN Catalog API](https://apis.io/apis/dtn/dtn-catalog-api/) — Returns layers and layer groups.
 - [DTN Endpoints API](https://apis.io/apis/dtn/dtn-endpoints-api/) — The the Agency Bulletin API (ABA) is designed around two major endpoints, each offering unique functionalities tailored to your diverse weather bulletin…
 - [DTN Health API](https://apis.io/apis/dtn/dtn-health-api/) — Utility endpoints used by K8s
-- [DTN Health Check API](https://apis.io/apis/dtn/dtn-health-check-api/) — The Health Check API from DTN, for health check.
-- [DTN Information API](https://apis.io/apis/dtn/dtn-information-api/) — The Information API from DTN, for information.
-- [DTN Orders API](https://apis.io/apis/dtn/dtn-orders-api/) — The Orders API from DTN, for orders.
+- [DTN Health Check API](https://apis.io/apis/dtn/dtn-health-check-api/) — The Health Check API from DTN — 1 operation(s) for health check.
+- [DTN Information API](https://apis.io/apis/dtn/dtn-information-api/) — The Information API from DTN — 5 operation(s) for information.
+- [DTN Orders API](https://apis.io/apis/dtn/dtn-orders-api/) — The Orders API from DTN — 3 operation(s) for orders.
 - [DTN Parameters API](https://apis.io/apis/dtn/dtn-parameters-api/) — This API offers climatological data for any numerical month and day, including leap day (February 29). It’s possible to aggregate certain parameters over…
 
 ### Published properties
